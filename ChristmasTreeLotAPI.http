@@ -1,0 +1,6 @@
+@ChristmasTreeLotAPI_HostAddress = http://localhost:5076
+
+GET {{ChristmasTreeLotAPI_HostAddress}
+Accept: application/json
+
+###
